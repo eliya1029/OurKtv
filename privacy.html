@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>隱私權政策 — 我們的KTV (OurKTV)</title>
+<style>
+  body {
+    margin: 0;
+    background: #0f0d18;
+    color: #e5e7eb;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", sans-serif;
+    line-height: 1.75;
+    padding: 36px 18px;
+  }
+  .container {
+    max-width: 780px;
+    margin: 0 auto;
+    background: #181426;
+    border: 1px solid #2e2646;
+    border-radius: 16px;
+    padding: 32px 36px;
+    box-shadow: 0 12px 36px rgba(0, 0, 0, 0.45);
+  }
+  h1 {
+    margin: 0 0 6px;
+    font-size: 26px;
+    color: #ffffff;
+  }
+  .meta {
+    color: #fbbf24;
+    font-size: 13px;
+    margin-bottom: 24px;
+  }
+  h2 {
+    margin: 26px 0 10px;
+    font-size: 18px;
+    color: #fcd34d;
+    border-bottom: 1px solid #2e2646;
+    padding-bottom: 6px;
+  }
+  p, li {
+    font-size: 14.5px;
+    color: #d1d5db;
+  }
+  ul {
+    padding-left: 20px;
+  }
+  .badge {
+    display: inline-block;
+    background: rgba(56, 189, 248, 0.15);
+    color: #7dd3fc;
+    border: 1px solid rgba(56, 189, 248, 0.35);
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+  a { color: #38bdf8; }
+  hr {
+    border: none;
+    border-top: 1px solid #2e2646;
+    margin: 30px 0;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="badge">Privacy Policy / 隱私權政策</div>
+  <h1>我們的KTV (OurKTV) 隱私權政策</h1>
+  <div class="meta">最後更新日期：2026 年 12 月 15 日 ｜ 適用版本：Chrome 擴充功能 v1.3.1 及以上</div>
+
+  <h2>1. 總覽與核心承諾</h2>
+  <p>感謝您使用「我們的KTV (OurKTV) — YouTube 練唱與升降 Key 助手」（以下簡稱「本擴充功能」）。我們高度重視您的個人隱私，本擴充功能<strong>不蒐集、不追蹤、不傳輸、亦不出售</strong>任何個人身分資訊、瀏覽紀錄或音訊內容至任何外部伺服器。</p>
+
+  <h2>2. 音訊處理方式（100% 本機運算）</h2>
+  <p>本擴充功能僅在您主動開啟 YouTube 影片頁面時，透過瀏覽器內建的 Web Audio API 與 AudioWorklet，於您電腦的記憶體中進行即時升降 Key 與 STFT 頻譜導唱人聲分離。所有音訊串流均完全在您的本機瀏覽器內完成運算，絕不會錄製、儲存或上傳至任何雲端主機。</p>
+
+  <h2>3. 資料儲存與同步說明</h2>
+  <ul>
+    <li><strong>本機儲存（chrome.storage.local）</strong>：用於儲存您自行建立的歌單分類、我的最愛標記、各曲專屬升降 Key、導唱比例、自訂歌詞與歡唱備註。</li>
+    <li><strong>瀏覽器帳號同步（chrome.storage.sync）</strong>：當您在 Chrome 瀏覽器登入個人 Google 帳號並開啟同步功能時，您的歌單與調音設定會透過 Chrome 官方加密同步機制跨裝置保存（例如在 Windows 與 macOS 電腦間自動同步），開發者無法存取這些資料。</li>
+    <li><strong>介面偏好（localStorage）</strong>：僅於 YouTube 網域下保存您拖曳後的懸浮按鈕座標位置。</li>
+  </ul>
+
+  <h2>4. 權限使用說明</h2>
+  <ul>
+    <li><code>storage</code>：保存及同步您的個人練唱歌單、升降 Key 與歌詞設定。</li>
+    <li><code>activeTab</code>：僅於您點擊工具列圖示內的按鈕時，偵測目前分頁是否為 YouTube 以重新喚醒練唱面板，或開啟 YouTube 頁面。</li>
+    <li><code>*://*.youtube.com/*</code>：僅在 YouTube 網站載入練唱控制面板並即時處理影片音訊。</li>
+  </ul>
+
+  <h2>5. 第三方資料分享與廣告</h2>
+  <p>本擴充功能不含任何廣告追蹤碼、分析套件（Analytics）或遠端執行的外部程式碼，亦不會將您的任何資料提供予第三方。</p>
+
+  <h2>6. 聯絡我們</h2>
+  <p>若您對本隱私權政策有任何疑問，請來信至：<a href="mailto:elle1029@gmail.com">elle1029@gmail.com</a></p>
+
+  <hr>
+
+  <h1>Privacy Policy (English Summary)</h1>
+  <p><strong>OurKTV</strong> processes all YouTube audio (pitch shifting and STFT vocal removal) <strong>100% locally inside your browser</strong> using Web Audio API and AudioWorklet. We do <strong>not</strong> collect, transmit, track, or sell any personal data, browsing history, or audio content.</p>
+  <p>Your songbook folders, favorite songs, custom pitch keys, vocal guide levels, lyrics, and singing notes are stored solely in your browser's local storage (<code>chrome.storage.local</code>) and synced via Chrome's built-in sync service (<code>chrome.storage.sync</code>) if you are signed into Chrome. The developer has no access to your data.</p>
+  <p>Contact: <a href="mailto:elle1029@gmail.com">elle1029@gmail.com</a></p>
+</div>
+</body>
+</html>
